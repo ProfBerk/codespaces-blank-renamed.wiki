@@ -97,8 +97,5 @@ Shell script (run.sh)
 
 This page was created during ProfBerk's first day with Java as a compact classroom reference. The content is distilled from a small "instant gratification" Java demo (progress bar + confetti). It focuses on the minimal structure and the core concepts needed to rebuild the demo by hand using an editor and autocomplete, and it supplies a repeatable checklist to follow every time a short CLI animation program is created.
 
-If you'd like, I can:
-- convert this into a repository README file,
-- produce an ASCII-only fallback source file,
-- or generate a short one-page slide for your class from this content.
+
 ```
