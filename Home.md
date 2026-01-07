@@ -8,3 +8,4 @@ Together with Claude, I tried to create write-ups for each week. They are faulty
 ## Here is where I keep track of learnings
 
 * [Week 1](https://github.com/ProfBerk/codespaces-blank-renamed/wiki/Week-1)
+* [Java Coding Skill Levels]
