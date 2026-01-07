@@ -1,4 +1,4 @@
-# Classification of [this](https://github.com/ProfBerk/codespaces-blank-renamed/blob/main/HelloGratification.java)code.
+## Classification of [this](https://github.com/ProfBerk/codespaces-blank-renamed/blob/main/HelloGratification.java) code.
 Short answer: Level 2 — Syntax Practitioner (with a little overlap into Level 3).
 
 Why
@@ -34,7 +34,8 @@ If you want, I can:
 - give a short set of exercises (with solutions) that take this program step-by-step from Level 2 → Level 4. Which would you prefer?
 
 
-# Explaining the Code to a Student at Level 3 (more challenging for a student at level 2 to read an explanation at this level - alternatively choose to get the explanation for Level 2 student)
+## Explaining the Code
+(to a Student at Level 3 (more challenging for a student at level 2 to read an explanation at this level - alternatively choose to get the explanation for Level 2 student)
 
 Since a student at Level 3 (Object‑Oriented Beginner) already knows classes, methods, fields, and basic encapsulation. The goal here is to teach them how to read the Gratification program like a developer: identify structure, follow the data flow, understand why things are static/utility, and spot simple refactors that make it more object‑oriented.
 
