@@ -9,7 +9,7 @@ Contributed with: GitHub Copilot (author note at bottom)
 
 ## 1) Minimalistic pseudocode (high-level)
 
-[This](https://github.com/ProfBerk/codespaces-blank-renamed/blob/main/HelloGratification.java)is the smallest clear structure that captures the program flow and helpers.
+[This](https://github.com/ProfBerk/codespaces-blank-renamed/blob/main/HelloGratification.java) is the smallest clear structure that captures the program flow and helpers.
 
 Main
 - print "starting" message
