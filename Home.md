@@ -3,7 +3,9 @@
 ## Is there a textbook?
 Together with Claude, I tried to create write-ups for each week. They are faulty and have not been checked at all. Enter at your own peril. Feedback welcome. 
 
+* [[Outline]]
 * [Chapter 1](https://github.com/ProfBerk/codespaces-blank-renamed/wiki/Week-1-%E2%80%90-CH-1-(first-draft-proposal))
+
 
 ## Here is where I keep track of learnings
 
