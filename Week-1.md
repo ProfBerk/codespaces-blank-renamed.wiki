@@ -6,6 +6,7 @@ Author: ProfBerk
 Contributed with: GitHub Copilot (author note at bottom)
 
 ---
+I am not really the author - I authored the prompt for this and I cannot take responsibility for its content yet. This text serves a demo of "instant gratification not just for the code but also for the documentation. 
 
 ## 1) Minimalistic pseudocode (high-level)
 
@@ -95,7 +96,7 @@ Shell script (run.sh)
 
 ## Author note — how this wiki page was conceived
 
-This page was created during ProfBerk's first day with Java as a compact classroom reference. The content is distilled from a small "instant gratification" Java demo (progress bar + confetti). It focuses on the minimal structure and the core concepts needed to rebuild the demo by hand using an editor and autocomplete, and it supplies a repeatable checklist to follow every time a short CLI animation program is created.
+This page was created during ProfBerk's first day with Java as a compact classroom reference. The content is distilled from a small "instant gratification" Java demo (progress bar + confetti). It focuses on the minimal structure and the core concepts needed to rebuild the demo by hand using an editor and autocomplete, and it supplies a repeatable checklist to follow every time a short CLI animation program is created. The text was entirely generated and not read by the person who prompted for it. It may or may not be useful to anyone, including myself. This is NOT how you should publish or co-create with AI.
 
 
 ```
