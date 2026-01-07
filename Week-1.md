@@ -10,7 +10,7 @@ I am not really the author - I authored the prompt for this and I cannot take re
 
 ## 1) Minimalistic pseudocode (high-level)
 
-[This](https://github.com/ProfBerk/codespaces-blank-renamed/blob/main/HelloGratification.java) is the smallest clear structure that captures the program flow and helpers.
+[This](https://github.com/ProfBerk/codespaces-blank-renamed/blob/main/HelloGratification.java) is the smallest clear structure that captures the program flow and helpers. Notice that the code was 100% generated based on a simple query to create an instant gratification code. 
 
 Main
 - print "starting" message
