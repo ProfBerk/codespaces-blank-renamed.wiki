@@ -1,7 +1,7 @@
 # My Semester Notes
 
 ## Is there a textbook?
-I might share my programming book but not sure yet. 
+Together with Claude, I tried to create write-ups for each week. They are faulty and have not been checked at all. Enter at your own peril. Feedback welcome. 
 
 * [Chapter 1](https://github.com/ProfBerk/codespaces-blank-renamed/wiki/Week-1-%E2%80%90-CH-1-(first-draft-proposal))
 
