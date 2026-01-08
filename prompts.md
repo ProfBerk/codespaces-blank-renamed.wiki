@@ -27,3 +27,5 @@ In addition, reading the generated code will help you get used to thinking at th
 * [[Script 1.5 (gate)]]
 * [[Script 2-L2 (code skeleton)]]
 * [[Script R (repair)]]
+
+[Example for Level 2 Code](https://github.com/ProfBerk/codespaces-blank-renamed/tree/main/StudentGradebook-L2
