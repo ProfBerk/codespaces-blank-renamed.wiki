@@ -21,6 +21,8 @@ In addition, reading the generated code will help you get used to thinking at th
 * [[Script 2-L1 (code skeleton)]]
 * [[Script R (repair)]]
 
+[Example for Level 1 Code](https://github.com/ProfBerk/codespaces-blank-renamed/tree/main/FunnyAdder-L1)
+
 ### Level 2 kit
 * [[Script 0 (ideas)]]
 * [[Script 1-L2 (design)]]
@@ -28,4 +30,4 @@ In addition, reading the generated code will help you get used to thinking at th
 * [[Script 2-L2 (code skeleton)]]
 * [[Script R (repair)]]
 
-[Example for Level 2 Code](https://github.com/ProfBerk/codespaces-blank-renamed/tree/main/StudentGradebook-L2
+[Example for Level 2 Code](https://github.com/ProfBerk/codespaces-blank-renamed/tree/main/StudentGradebook-L2)
