@@ -1,4 +1,4 @@
-## Classification of [this](https://github.com/ProfBerk/codespaces-blank-renamed/blob/main/HelloGratification.java) code.
+## Classification of [this](https://github.com/ProfBerk/codespaces-blank-renamed/blob/main/Gratification-code/HelloGratification.java) code.
 Short answer: Level 2 — Syntax Practitioner (with a little overlap into Level 3).
 
 Why
