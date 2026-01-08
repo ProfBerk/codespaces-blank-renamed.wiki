@@ -1108,6 +1108,11 @@ while (continueCalculating) {
 
 }
 ```
+
+The below challenges can be too difficult for some. 
+That is where AI comes in handy.
+These [[prompts]] are designed to scaffold you work so you can concentrate on Level 1 or Level 2 learning goals. 
+
 **Challenge 2: Student Database System** Create a simple system to manage student information.
 
 _Requirements_:
