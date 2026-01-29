@@ -76,9 +76,10 @@ Operator Meaning Example Result
 >= Greater than or equal 5 >= 3 true
 ```
 
-Important Note: Remember that == is used for comparison, while = is used for assignment!Logical Operators
+Important Note: Remember that == is used for comparison, while = is used for assignment!
 
-### Logical operators combine multiple boolean expressions:
+### Logical Operators
+Logical operators combine multiple boolean expressions:
 
 Operator Meaning Example Result
 ```
@@ -121,6 +122,7 @@ int temperature = 25;
 if (temperature > 20) {
 System.out.println("It's warm outside!");
 }
+```
 
 ### The if-else Statement
 The if-else statement provides an alternative path when the condition is false:
@@ -140,6 +142,7 @@ System.out.println("You can vote!");
 } else {
 System.out.println("You cannot vote yet.");
 }
+```
 
 ### The if-else if-else Statement
 For multiple conditions, use else if:
@@ -291,8 +294,7 @@ Key Concepts Demonstrated:
 * Nested if statements for detailed feedback
 * Boolean variables to store true/false states
 
-### Example 2: Grade Calculator with Multiple Conditions (Practical
-Application)
+### Example 2: Grade Calculator with Multiple Conditions (Practical Application)
 Now let's create a more complex program that calculates letter grades and provides feedback:
 ```
 public class GradeCalculator {
@@ -359,6 +361,8 @@ Grade CalculatorScore: 87
 Letter Grade: B
 Feedback: Good work!
 Status: PASSING
+```
+
 Key Concepts Demonstrated:
 * Extended if-else if chains for multiple conditions
 * Character variables for storing letter grades
@@ -367,6 +371,7 @@ Key Concepts Demonstrated:
 
 Example 3: Game Logic with Switch Statement (Advanced Integration)
 Let's create a Rock-Paper-Scissors game that demonstrates complex conditional logic:
+
 ```
 public class RockPaperScissors {
 public static void main(String[] args) {
@@ -454,11 +459,15 @@ System.out.println("Scissors cuts Paper!");
 ```
 
 Output:
+
+```
 Rock-Paper-Scissors Game
 Player 1: Rock
 Player 2: Scissors
 Result: Player 1 wins!
 Explanation:Rock crushes Scissors!
+```
+
 Key Concepts Demonstrated:
 * Switch statements for clean value mapping
 * Complex logical expressions with multiple OR conditions
@@ -640,7 +649,7 @@ System.out.println("Valid Amount: " + validAmount);
 System.out.println();
 // Final decision
 if (sufficientBalance && withinDailyLimit && atmHasCash && validAmount) {
-System.out.println("脥 � Transaction APPROVED");
+System.out.println("Transaction APPROVED");
 System.out.println("Please take your cash: $" + requestedAmount);
 // Update balances
 double newBalance = accountBalance - requestedAmount;
