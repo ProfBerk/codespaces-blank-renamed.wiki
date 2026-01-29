@@ -654,5 +654,5 @@ o	Finding a value by key in a HashMap
 o	Adding an element to an array vs ArrayList
 o	Explain when each choice would be most appropriate
 
-_``Understanding Java's type system and data structures is fundamental to becoming a proficient Java programmer. These concepts will serve as the building blocks for more advanced topics in object-oriented programming, algorithm design, and software architecture.``_
+_Understanding Java's type system and data structures is fundamental to becoming a proficient Java programmer. These concepts will serve as the building blocks for more advanced topics in object-oriented programming, algorithm design, and software architecture._
 
