@@ -20,6 +20,12 @@ Before proceeding, ensure you understand:
 *	Control structures (loops and conditionals)
 *	The concept of objects vs. primitive values
 
+## Other Interactive Resources
+[Data Types](https://www.w3schools.com/java/java_data_types.asp)
+[Casting](https://www.w3schools.com/java/java_type_casting.asp)
+[Operators](https://www.w3schools.com/java/java_operators.asp)
+[Strings](https://www.w3schools.com/java/java_strings.asp)
+
 ## Conceptual Foundation
 ### Core Concepts Introduction
 Java's type system serves as both a safety net and a performance optimization tool. Every variable in Java must be declared with a specific type, and the compiler checks that operations performed on variables are appropriate for their types. This strong typing prevents many runtime errors that plague dynamically typed languages.
