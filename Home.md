@@ -8,6 +8,11 @@ Together with Claude, I tried to create write-ups for each week. They are faulty
 * [[Chapter 2]]
 * [[Chapter 3]]
 * [[Chapter 4]]
+* [[Chapter 5]]
+* [[Chapter 6]]
+* [[Chapter 7]]
+* [[Chapter 8]]
+* [[Chapter 9]]
 
 ## Here is where I keep track of learnings
 
