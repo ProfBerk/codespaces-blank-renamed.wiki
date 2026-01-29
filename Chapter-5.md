@@ -25,6 +25,7 @@ Before proceeding, ensure you understand:
 [Casting](https://www.w3schools.com/java/java_type_casting.asp)
 [Operators](https://www.w3schools.com/java/java_operators.asp)
 [Strings](https://www.w3schools.com/java/java_strings.asp)
+[Arrays](https://www.w3schools.com/java/java_arrays.asp)
 
 ## Conceptual Foundation
 ### Core Concepts Introduction
