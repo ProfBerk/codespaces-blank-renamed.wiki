@@ -4,15 +4,15 @@
 Together with Claude, I tried to create write-ups for each week. They are faulty and have not been checked at all. Enter at your own peril. Feedback welcome. 
 
 * [[Outline]]
-* [Chapter 1](https://github.com/ProfBerk/codespaces-blank-renamed/wiki/Week-1-%E2%80%90-CH-1-(first-draft-proposal))
-* [[Chapter 2]]
-* [[Chapter 3]]
-* [[Chapter 4]]
-* [[Chapter 5]]
-* [[Chapter 6]]
-* [[Chapter 7]]
-* [[Chapter 8]]
-* [[Chapter 9]]
+* [Chapter 1](https://github.com/ProfBerk/codespaces-blank-renamed/wiki/Week-1-%E2%80%90-CH-1-(first-draft-proposal)) Environment and First Coding
+* [[Chapter 2]] Programming Languages (skipped and replaced with use of AI) - see papers on Miro
+* [[Chapter 3]] Looping
+* [[Chapter 4]] Exceptions
+* [[Chapter 5]] Data Types 
+* [[Chapter 6]] Housekeeping
+* [[Chapter 7]] Functions
+* [[Chapter 8]] Debugging
+* [[Chapter 9]] Retrospectives
 
 ## Here is where I keep track of learnings
 
