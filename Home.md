@@ -6,6 +6,8 @@ Together with Claude, I tried to create write-ups for each week. They are faulty
 * [[Outline]]
 * [Chapter 1](https://github.com/ProfBerk/codespaces-blank-renamed/wiki/Week-1-%E2%80%90-CH-1-(first-draft-proposal))
 * [[Chapter 2]]
+* [[Chapter 3]]
+* [[Chapter 4]]
 
 ## Here is where I keep track of learnings
 
