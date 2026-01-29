@@ -8,7 +8,7 @@ Together with Claude, I tried to create write-ups for each week. They are faulty
 * [[Chapter 2]] Programming Languages (skipped and replaced with use of AI) - see papers on Miro
 * [[Chapter 3]] Looping
 * [[Chapter 4]] Exceptions
-* [[Chapter 5]] Data Types (in progress)
+* [[Chapter 5]] Data Types
 * [[Chapter 6]] Housekeeping (in progress)
 * [[Chapter 7]] Functions (in progress)
 * [[Chapter 8]] Debugging (in progress)
