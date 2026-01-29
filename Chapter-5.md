@@ -27,6 +27,7 @@ Before proceeding, ensure you understand:
 [Strings](https://www.w3schools.com/java/java_strings.asp)
 [Arrays](https://www.w3schools.com/java/java_arrays.asp)
 [Type Casting](https://www.w3schools.com/programming/prog_type_casting.php)
+[Array List](https://www.w3schools.com/java/java_howto_loop_through_arraylist.asp)
 
 ## Conceptual Foundation
 ### Core Concepts Introduction
