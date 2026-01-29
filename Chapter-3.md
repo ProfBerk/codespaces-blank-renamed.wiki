@@ -21,7 +21,7 @@ Before diving into loops, ensure you're comfortable with:
 *	Basic arithmetic operations
 *	Understanding of boolean expressions
 
-Other interactive resources
+### Other interactive resources
 [while](https://www.w3schools.com/java/java_while_loop.asp)
 [for](https://www.w3schools.com/java/java_for_loop.asp)
 [break](https://www.w3schools.com/java/java_break.asp)
