@@ -32,6 +32,12 @@ Before diving into conditional logic, ensure you're comfortable with:
 * String operations and comparisons
 * Understanding of true and false boolean values
 
+### Other interactive resources
+[switch](https://www.w3schools.com/java/java_switch.asp)
+[if if-else](https://www.w3schools.com/java/java_conditions.asp)
+[boolean](https://www.w3schools.com/java/java_booleans.asp)
+
+
 ## Conceptual Foundation
 
 ### What is Conditional Logic?
