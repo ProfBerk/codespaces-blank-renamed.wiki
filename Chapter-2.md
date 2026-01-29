@@ -1,3 +1,4 @@
+### NOT READY FOR READING
 Chapter 2: Programming Languages, Paradigms, and Sustainability
 1. Chapter Opening
 Learning Objectives
