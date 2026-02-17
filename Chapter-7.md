@@ -11,6 +11,9 @@ By the end of this chapter, you will be able to:
 * Solve real-world problems by breaking them into reusable functions
 * Debug common errors in method implementation and recursion
 
+Links: 
+[Methods](https://www.w3schools.com/java/java_methods.asp)
+
 ## Chapter Overview
 This chapter introduces you to one of the most fundamental concepts in programming: functions (called methods in Java). You'll learn how to break complex problems into smaller, manageable pieces using methods, and explore the elegant concept of recursion—where a method calls itself to solve problems step by step.
 Functions are the building blocks of well-structured programs. They allow you to write code once and reuse it multiple times, making your programs more organized, readable, and maintainable. We'll start with basic method creation and progress to advanced topics like recursion and optimization techniques.
