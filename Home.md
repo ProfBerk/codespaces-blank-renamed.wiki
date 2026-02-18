@@ -10,7 +10,7 @@ Together with Claude, I tried to create write-ups for each week. They are faulty
 * [[Chapter 4]] Exceptions
 * [[Chapter 5]] Data Types
 * [[Chapter 6]] Housekeeping (in progress)
-* [[Chapter 7]] Functions (in progress)
+* [[Chapter 7]] Functions 
 * [[Chapter 8]] Debugging (in progress)
 * [[Chapter 9]] Retrospectives (in progress)
 
