@@ -14,7 +14,7 @@ Together with Claude, I tried to create write-ups for each week. They are faulty
 * [[Chapter 8]] Debugging (in progress)
 * [[Chapter 9]] Retrospectives (in progress)
 
-## Here is where I keep track of learnings
+## Here is where I keep track of learnings ... serves as an example
 
 * [Week 1](https://github.com/ProfBerk/codespaces-blank-renamed/wiki/Week-1)
   * [Java Coding Skill Levels](https://github.com/ProfBerk/codespaces-blank-renamed/wiki/Java-Skill-Levels)
