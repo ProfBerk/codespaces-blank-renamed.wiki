@@ -1,5 +1,5 @@
 
-##  9-Week Syllabus – Programming Java S1 (2026)
+##  8-Week Syllabus Version – Programming Java S1 (2026)
 
 
 
@@ -79,25 +79,17 @@
 
 ### **Week 7 — Sort Yourself**
 
-**Theme:** Order, comparison, structure
+**Theme:** Method Calls through Examples 
 
 * Sorting concepts
 * Decision logic
+* Heavy reuse of previous concepts
 * First encounters with efficiency thinking
 
----
-
-### **Week 8 — Housekeeping**
-
-**Theme:** Code quality and maintainability
-
-* Refactoring
-* Naming
-* Cleanup and polish
 
 ---
 
-### **Week 9 — Project Presentation**
+### **Week 8 — Project Presentation**
 
 **Theme:** Communication and reflection
 
